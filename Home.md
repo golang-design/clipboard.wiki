@@ -4,3 +4,5 @@ Welcome to the clipboard wiki!
 
 - [changkun/midgard](https://changkun.de/s/midgard): A universal clipboard service
 - [microo8/photon](https://gitlab.com/microo8/photon): Fast RSS reader as light as a photon
+
+See more: https://pkg.go.dev/golang.design/x/clipboard?tab=importedby
